@@ -14,6 +14,11 @@ To begin, install the required dependencies using the following command:
 
 ```bash
 pnpm i
+
+npm install
+
+npm run dev
+pnpm dev
 ```
 
 ### Configuration
@@ -42,4 +47,39 @@ After installing the dependencies, and adding configuration variables run the de
 pnpm dev
 ```
 
+
+
+
+
+## prerequistes
+. node.js 18+ and npm
+
+. better auth
+
+. neon postgresql
+
+. goggle auth 
+
+. resend email
+
+
+
+Start the development server:
+```
+npm run dev
+```
+## step-by-step setup
+
+
+## Deploy on Vercel
+
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+## Support
+
+For support, please open an issue in the GitHub repository or contact the maintainers.
+
+## Made with ❤️ by Jovo
+
+
+
